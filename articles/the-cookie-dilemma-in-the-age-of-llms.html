@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cookie dilemma in the age of LLMs! · Mohamed Suleiman</title>
+<meta name="description" content="Imagine a small neighbourhood bakery that everyone loves. The owner knows his regulars by name, who likes extra cinnamon, who picks up cookies for their chil…">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The cookie dilemma in the age of LLMs!">
+<meta property="og:description" content="Imagine a small neighbourhood bakery that everyone loves. The owner knows his regulars by name, who likes extra cinnamon, who picks up cookies for their chil…">
+<meta name="author" content="Mohamed Suleiman">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f2a33'/%3E%3Ctext x='32' y='43' font-size='30' font-weight='800' text-anchor='middle' fill='%23edbb45' font-family='Arial'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>
+:root{--bg:#fff;--ink:#1f2a33;--mute:#5e6a73;--line:#e3dcd3;--card:#fafaf8;--teal:#7fb5b0;--sun:#edbb45;--coral:#e56f59;--blue:#6d86b5;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.6}
+a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:820px;margin:0 auto;padding:1.1rem 1.2rem}
+.back{font-weight:700;text-decoration:none;display:inline-flex;gap:.4rem}
+.back:hover,.back:focus-visible{color:var(--coral);outline:none}
+.hire{font-weight:700;font-size:.95rem;text-decoration:none;background:var(--ink);color:#fff;border-radius:99px;padding:.5rem 1.1rem}
+main{max-width:820px;margin:0 auto;padding:0 1.2rem 3rem}
+.art-hero{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin-bottom:2rem}
+.art-body{direction:rtl;text-align:right;font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,system-ui,sans-serif;font-size:1.15rem;line-height:2.05;max-width:680px;margin-inline:auto}
+.art-body h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.4;font-weight:800;margin-bottom:1.6rem}
+.art-body p{margin-bottom:1.1rem}
+.art-body p.em{font-weight:700;font-size:1.25rem;margin:1.6rem 0}
+.art-body blockquote{margin:1.2rem 0 1.6rem;padding:.4rem 1.2rem;border-inline-start:4px solid var(--coral);font-weight:600;font-size:1.25rem}
+.art-body ul.lines{list-style:none;padding:0;margin:0 0 1.4rem}
+.art-body ul.lines li{padding:.55rem 1.1rem;margin-bottom:.5rem;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.art-body.ltr{direction:ltr;text-align:left;font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.85}
+.art-body p.more{margin-top:2rem;font-weight:700}
+.art-body p.more a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:3px;text-underline-offset:4px}
+.art-body p.more a:hover,.art-body p.more a:focus-visible{color:var(--coral);outline:none}
+.art-body h2{font-size:1.4rem;font-weight:800;line-height:1.4;margin:2rem 0 .6rem}
+.art-body p.dek{font-size:1.2rem;color:var(--mute);font-style:italic;margin-bottom:1.6rem}
+.art-body p.q{font-weight:700;margin-top:1.6rem}
+.art-share{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;max-width:680px;margin:0 auto 1.6rem;direction:ltr}
+.art-share a,.art-share button{font:600 .9rem 'Bricolage Grotesque',system-ui,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:99px;padding:.45rem 1rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.art-share a:hover,.art-share button:hover,.art-share a:focus-visible,.art-share button:focus-visible{background:var(--ink);color:#fff;outline:none}
+.art-share .cp{background:var(--coral);border-color:var(--coral);color:#fff}
+.foot{max-width:680px;margin:3rem auto 0;padding-top:1.6rem;border-top:1px solid var(--line);text-align:center;color:var(--mute)}
+.foot a{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:3px;text-underline-offset:4px}
+</style>
+</head>
+<body>
+<header class="top"><a class="back" href="../index.html#copy">← Portfolio</a><a class="hire" href="../index.html#contact">Hire Me</a></header>
+<main>
+<div class="art-share" aria-label="Share"></div>
+<img class="art-hero" src="img/the-cookie-dilemma-in-the-age-of-llms.webp" alt="Meeting room with a whiteboard of LLM diagrams, laptops and a brain model on the table">
+<article class="art-body ltr" lang="en"><h1>The cookie dilemma in the age of LLMs!</h1><p>Imagine a small neighbourhood bakery that everyone loves. The owner knows his regulars by name, who likes extra cinnamon, who picks up cookies for their children after school. Over the years, he has built something people trust.</p><p>Then a friend offers a shortcut: buy everything ready-made from a giant industrial supplier, warm it up, and sell it under the bakery’s name. No sleepless nights. No skilled bakers needed.</p><p>The bakery still carries his name above the door, but what made it worth visiting is gone. And with the craft goes something harder to recover: the knowledge, the judgment, and the deep understanding of what his customers actually want.</p><p>This is exactly what most companies are doing with large language models today. They plug into GPT, Gemini, or Claude, wrap it in their own interface, and call it their AI; rarely stopping to ask what they are quietly giving up in return.</p><h2>What an LLM actually is?</h2><p>A large language model is not an intelligence engine. It is a prediction engine — trained on vast amounts of text to generate the most statistically plausible next word in a sequence. It does not look things up. It does not know your business. It generates output based on patterns in someone else’s data, frozen at a point in time that is not now.</p><p>When your business plugs into a third-party LLM via API, every response your customers receive is shaped by that model’s training, not by knowledge of your domain, your customers, or your edge cases. You inherit every limitation of the base model as your own. You cannot offer what it does not know.</p><p class="more"><a href="https://www.linkedin.com/pulse/cookie-dilemma-age-llm-mohamed-suleiman-fiq8f/" target="_blank" rel="noopener noreferrer">For full article</a>…</p></article>
+<p class="foot">By <a href="../index.html">Mohamed Suleiman</a> · <a href="../index.html#copy">More writing</a></p>
+</main>
+<script>
+(function(){var bar=document.querySelector('.art-share');if(!bar)return;
+var url=location.href,title=document.querySelector('h1').textContent;
+bar.innerHTML='';
+function mk(tag,cls,txt,href){var e=document.createElement(tag);if(cls)e.className=cls;e.textContent=txt;if(href){e.href=href;e.target='_blank';e.rel='noopener noreferrer';}else e.type='button';return e;}
+var cp=mk('button','cp','Copy link');
+cp.onclick=function(){function done(){cp.textContent='Copied ✓';setTimeout(function(){cp.textContent='Copy link';},1800);}
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(done,fb);}else fb();
+ function fb(){var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}t.remove();}};
+bar.appendChild(cp);
+bar.appendChild(mk('a','','LinkedIn','https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url)));
+bar.appendChild(mk('a','','WhatsApp','https://wa.me/?text='+encodeURIComponent(title+' '+url)));
+if(navigator.share){var sh=mk('button','','Share…');sh.onclick=function(){navigator.share({title:title,url:url}).catch(function(){});};bar.appendChild(sh);}
+})();
+</script>
+</body>
+</html>
